@@ -69,6 +69,9 @@ setup(
     
     # Optional dependencies
     extras_require={
+        "ui": [
+            "streamlit>=1.20.0",          # Web UI framework
+        ],
         "dev": [
             "pytest>=6.0.0",
             "pytest-cov>=2.10.0",
@@ -103,6 +106,9 @@ setup(
             
             # Complete workflow automation
             "e2mc-workflow=e2mc_assistant.workflow.e2mc_workflow:main",
+            
+            # Web UI
+            "e2mc-ui=e2mc_assistant.ui.run:main",
         ],
     },
     

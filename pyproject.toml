@@ -37,6 +37,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+ui = [
+    "streamlit>=1.20.0",
+]
 dev = [
     "pytest>=6.0.0",
     "pytest-cov>=2.10.0",
@@ -61,6 +64,7 @@ e2mc-converter = "e2mc_assistant.converter.config_converter_enhanced:main"
 e2mc-analyzer = "e2mc_assistant.analyzer.video_analyzer:main"
 e2mc-submitter = "e2mc_assistant.requester.mediaconvert_job_submitter:main"
 e2mc-workflow = "e2mc_assistant.workflow.e2mc_workflow:main"
+e2mc-ui = "e2mc_assistant.ui.run:main"
 
 [project.urls]
 Homepage = "https://github.com/xzy0223/encoding2mediaconvert"

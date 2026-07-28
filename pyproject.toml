@@ -34,6 +34,7 @@ dependencies = [
     "boto3>=1.26.0",
     "botocore>=1.29.0",
     "jsonschema>=4.0.0",
+    "streamlit>=1.20.0",
 ]
 
 [project.optional-dependencies]
@@ -61,6 +62,7 @@ e2mc-converter = "e2mc_assistant.converter.config_converter_enhanced:main"
 e2mc-analyzer = "e2mc_assistant.analyzer.video_analyzer:main"
 e2mc-submitter = "e2mc_assistant.requester.mediaconvert_job_submitter:main"
 e2mc-workflow = "e2mc_assistant.workflow.e2mc_workflow:main"
+e2mc-ui = "e2mc_assistant.ui.run:main"
 
 [project.urls]
 Homepage = "https://github.com/xzy0223/encoding2mediaconvert"

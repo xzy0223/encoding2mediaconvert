@@ -61,6 +61,7 @@ setup(
         "boto3>=1.26.0",                  # AWS SDK for MediaConvert, S3, Bedrock
         "botocore>=1.29.0",               # AWS core library
         "jsonschema>=4.0.0",              # JSON schema validation
+        "streamlit>=1.20.0",              # Web UI framework
         
         # Standard library backports for older Python versions
         "pathlib2>=2.3.0; python_version<'3.4'",
@@ -103,6 +104,9 @@ setup(
             
             # Complete workflow automation
             "e2mc-workflow=e2mc_assistant.workflow.e2mc_workflow:main",
+            
+            # Web UI
+            "e2mc-ui=e2mc_assistant.ui.run:main",
         ],
     },
     

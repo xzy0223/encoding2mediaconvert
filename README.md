@@ -157,6 +157,32 @@ e2mc-workflow workflow --config-dir configs/ --s3-input s3://input/ --s3-output 
 
 ---
 
+## 🌐 Web UI
+
+E2MC Assistant includes an interactive web interface built with Streamlit for users who prefer a graphical workflow.
+
+### Launch the Web UI
+
+```bash
+# Using the CLI entry point
+e2mc-ui
+
+# Or run directly with Streamlit
+streamlit run src/e2mc_assistant/ui/app.py
+```
+
+### Web UI Pages
+
+| Page | Description |
+|------|-------------|
+| **Home** | Project overview and quick-start instructions |
+| **Convert** | Upload XML files, select rules/template, run conversion, and download JSON output |
+| **Profiles** | Browse and view XML profiles and converted JSON configs with syntax highlighting |
+| **Submit Job** | Submit MediaConvert jobs with S3 paths, IAM role, and region configuration |
+| **Job Status** | Query and display job status by ID, list recent jobs |
+
+---
+
 ## 🎯 Production Workflow Commands
 
 For production-level profile conversion and job submission, we recommend using these two core commands that provide comprehensive control and filtering capabilities:

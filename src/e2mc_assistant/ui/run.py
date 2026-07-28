@@ -30,6 +30,8 @@ def main():
         app_path,
         "--server.headless",
         "true",
+        "--server.address",
+        "localhost",
     ]
 
     st_main()

@@ -1,0 +1,4 @@
+# Additional dependencies for the E2MC Assistant Web UI
+# Install with: pip install e2mc-assistant[ui]
+# Or install directly: pip install -r requirements-ui.txt
+streamlit>=1.20.0

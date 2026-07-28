@@ -95,26 +95,8 @@ def render_submit_page():
 
     st.markdown("---")
 
-    # Optional filters
-    st.subheader("4. Optional Settings")
-
-    col5, col6 = st.columns(2)
-
-    with col5:
-        include_ids = st.text_input(
-            "Include IDs (comma-separated)",
-            value="",
-            help="Only include specific profile IDs",
-            key="submit_include",
-        )
-
-    with col6:
-        exclude_ids = st.text_input(
-            "Exclude IDs (comma-separated)",
-            value="",
-            help="Exclude specific profile IDs",
-            key="submit_exclude",
-        )
+    # Additional options
+    st.subheader("4. Options")
 
     track_job = st.checkbox(
         "Track job after submission",

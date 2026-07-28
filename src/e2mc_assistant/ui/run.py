@@ -16,7 +16,7 @@ def main():
     except ImportError:
         print(
             "Error: Streamlit is not installed. "
-            "Please install it with: pip install streamlit"
+            "Please install it with: pip install e2mc-assistant[ui]"
         )
         sys.exit(1)
 

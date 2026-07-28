@@ -68,28 +68,8 @@ def render_convert_page():
 
     st.markdown("---")
 
-    # Optional settings
-    st.subheader("3. Optional Filters")
-    col3, col4 = st.columns(2)
-
-    with col3:
-        include_ids = st.text_input(
-            "Include IDs (comma-separated)",
-            value="",
-            help="Only process profiles with these IDs",
-        )
-
-    with col4:
-        exclude_ids = st.text_input(
-            "Exclude IDs (comma-separated)",
-            value="",
-            help="Skip profiles with these IDs",
-        )
-
-    st.markdown("---")
-
     # Conversion action
-    st.subheader("4. Run Conversion")
+    st.subheader("3. Run Conversion")
 
     if st.button("Convert", type="primary", disabled=uploaded_file is None):
         if not rules_file or not os.path.exists(rules_file):
